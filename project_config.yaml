@@ -1,0 +1,47 @@
+project:
+  name: State-Wise Performance Trend Analysis and Predictive Intelligence System
+  type: Regression and Trend Analysis
+  dataset: RS_Session_258_AU_1749_A_to_F.csv
+data:
+  target: Recorded_Value
+  features:
+  - State/UT
+  - Year
+  years: &id001
+  - 2019
+  - 2020
+  - 2021
+  number_of_states_and_uts: 36
+  missing_value_strategy: Drop missing observations
+  aggregate_rows: Excluded
+preprocessing:
+  categorical_encoding: OneHotEncoder
+  year_scaling: StandardScaler
+  target_transformation: log1p
+machine_learning:
+  models:
+  - Linear_Regression
+  - Ridge_Regression
+  - Random_Forest
+  - Extra_Trees
+  - Gradient_Boosting
+  random_state: 42
+deep_learning:
+  architecture:
+  - 64
+  - 32
+  - 16
+  - 1
+  activation: relu
+  optimizer: Adam
+  learning_rate: 0.001
+  loss: mse
+  epochs: 250
+  batch_size: 16
+validation:
+  method: Leave-one-year-out
+  years: *id001
+outputs:
+  h5: models/state_performance_model.h5
+  pkl: models/state_performance_models.pkl
+  json: configs/project_metadata.json

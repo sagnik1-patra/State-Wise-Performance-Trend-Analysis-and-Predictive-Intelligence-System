@@ -1,0 +1,122 @@
+{
+    "project_name": "State-Wise Performance Trend Analysis and Predictive Intelligence System",
+    "dataset_information": {
+        "project_name": "State-Wise Performance Trend Analysis and Predictive Intelligence System",
+        "dataset": "RS_Session_258_AU_1749_A_to_F.csv",
+        "original_records": 39,
+        "valid_observations": 107,
+        "number_of_states_and_uts": 36,
+        "years": [
+            2019,
+            2020,
+            2021
+        ],
+        "states_and_uts": [
+            "Andaman and Nicobar Islands",
+            "Andhra Pradesh",
+            "Arunachal Pradesh",
+            "Assam",
+            "Bihar",
+            "Chandigarh",
+            "Chhattisgarh",
+            "Dadra and Nagar Haveli and Daman and Diu",
+            "Delhi",
+            "Goa",
+            "Gujarat",
+            "Haryana",
+            "Himachal Pradesh",
+            "Jammu and Kashmir",
+            "Jharkhand",
+            "Karnataka",
+            "Kerala",
+            "Ladakh",
+            "Lakshadweep",
+            "Madhya Pradesh",
+            "Maharashtra",
+            "Manipur",
+            "Meghalaya",
+            "Mizoram",
+            "Nagaland",
+            "Odisha",
+            "Puducherry",
+            "Punjab",
+            "Rajasthan",
+            "Sikkim",
+            "Tamil Nadu",
+            "Telangana",
+            "Tripura",
+            "Uttar Pradesh",
+            "Uttarakhand",
+            "West Bengal"
+        ],
+        "target": "Recorded_Value",
+        "features": [
+            "State/UT",
+            "Year"
+        ],
+        "missing_values": "Excluded from training",
+        "aggregate_rows": "Excluded from state-level modelling"
+    },
+    "machine_learning_models": [
+        "Linear_Regression",
+        "Ridge_Regression",
+        "Random_Forest",
+        "Extra_Trees",
+        "Gradient_Boosting"
+    ],
+    "evaluation_summary": [
+        {
+            "Model": "Linear_Regression",
+            "MAE": 7.437254208606021,
+            "RMSE": 15.778511244917928,
+            "R2_Score": 0.7826690989676554
+        },
+        {
+            "Model": "Extra_Trees",
+            "MAE": 9.734606783348337,
+            "RMSE": 18.019580657167026,
+            "R2_Score": 0.785547005705432
+        },
+        {
+            "Model": "Random_Forest",
+            "MAE": 13.522809607484499,
+            "RMSE": 26.763674549628423,
+            "R2_Score": 0.633951951976128
+        },
+        {
+            "Model": "Ridge_Regression",
+            "MAE": 13.477621586717758,
+            "RMSE": 31.66936561990011,
+            "R2_Score": 0.47756007626326974
+        },
+        {
+            "Model": "Gradient_Boosting",
+            "MAE": 16.024457591222653,
+            "RMSE": 34.10785356120438,
+            "R2_Score": 0.39767024245972743
+        }
+    ],
+    "deep_learning_metrics": {
+        "MAE": 5.687692665419907,
+        "RMSE": 16.84765214984705,
+        "R2_Score": 0.85962755489766
+    },
+    "deep_learning_architecture": {
+        "input_dimensions": 37,
+        "hidden_layers": [
+            64,
+            32,
+            16
+        ],
+        "output_dimensions": 1,
+        "activation": "relu",
+        "optimizer": "Adam",
+        "loss": "mse"
+    },
+    "saved_files": [
+        "models/state_performance_model.h5",
+        "models/state_performance_models.pkl",
+        "models/deep_learning_preprocessing.pkl",
+        "configs/project_config.yaml"
+    ]
+}
