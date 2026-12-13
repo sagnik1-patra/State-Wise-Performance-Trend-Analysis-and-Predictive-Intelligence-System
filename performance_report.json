@@ -1,0 +1,16 @@
+{
+    "project_name": "State-Wise Performance Trend Analysis and Predictive Intelligence System",
+    "best_model": "Linear_Regression",
+    "best_model_mae": 7.437254208606021,
+    "best_model_rmse": 15.778511244917928,
+    "best_model_r2": 0.7826690989676554,
+    "total_models": 5,
+    "total_predictions": 107,
+    "total_states": 36,
+    "years": [
+        2019,
+        2020,
+        2021
+    ],
+    "note": "Prediction graphs are based on fitted observations, not independent test predictions."
+}
