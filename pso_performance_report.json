@@ -1,0 +1,32 @@
+{
+    "project_name": "State-Wise Performance Trend Analysis and Predictive Intelligence System",
+    "optimization_algorithm": "Particle Swarm Optimization",
+    "optimized_algorithm": "Random Forest",
+    "best_parameters": {
+        "n_estimators": 50,
+        "max_depth": 2,
+        "min_samples_split": 6,
+        "min_samples_leaf": 4,
+        "max_features": 0.9224118791758015
+    },
+    "best_fitness_log_rmse": 1.7043257831997527,
+    "pso_model_mae": 21.78557369805117,
+    "pso_model_rmse": 48.2883274511374,
+    "pso_model_r2": -0.15315428408551535,
+    "number_of_observations": 107,
+    "number_of_states": 36,
+    "years": [
+        2019,
+        2020,
+        2021
+    ],
+    "deep_learning_metrics": {
+        "MAE": 5.74582816513253,
+        "RMSE": 17.39086334209119,
+        "R2_Score": 0.8504296963493356
+    },
+    "validation_method": "GroupKFold",
+    "validation_folds": 3,
+    "validation_group": "State/UT",
+    "note": "PSO predictions are out-of-fold predictions. The deep learning model is trained separately and is not PSO-optimized. Long-term forecasting is not validated by this short historical dataset."
+}
