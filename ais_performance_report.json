@@ -1,0 +1,31 @@
+{
+    "project_name": "State-Wise Performance Trend Analysis and Predictive Intelligence System",
+    "optimization": "Artificial Immune System",
+    "ais_algorithm": "Clonal Selection Algorithm",
+    "best_model": "Ridge_Regression",
+    "best_ais_parameters": {
+        "n_estimators": 50,
+        "max_depth": 3,
+        "min_samples_split": 3,
+        "min_samples_leaf": 3,
+        "max_features": 0.5
+    },
+    "best_ais_fitness": 0.3705656345416105,
+    "best_model_mae": 21.720225226145935,
+    "best_model_rmse": 48.363939677369814,
+    "best_model_r2": -0.15676844230576892,
+    "number_of_observations": 107,
+    "number_of_states": 36,
+    "years": [
+        2019,
+        2020,
+        2021
+    ],
+    "deep_learning_metrics": {
+        "MAE": 5.277873439849224,
+        "RMSE": 13.862674063013108,
+        "R2_Score": 0.9049620379074929
+    },
+    "validation": "GroupKFold by State/UT",
+    "note": "AIS optimization uses cross-validation on the available historical observations. Prediction CSV contains out-of-fold predictions. The deep learning model is trained separately and its training metrics are in-sample."
+}
